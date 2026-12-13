@@ -8,12 +8,7 @@
 
 ---
 Background: Software Engineering
-Career desire: AI Eval Engineer, Benchmark Engineer, or Eval Operations.
-
-Update: Checking in with everyone!
-
-Working on funding for graduate school. Taking remote courses while I wait for my PhD admission decision, I will accept. 🤞 #GoBeavs
-Corvallis is the best, and we're not done building.
+Career desire: AI Engineer, Benchmark Author/Reviewer, Full-Stack, or Software Development.
 
 ## 👋 About Me
 
