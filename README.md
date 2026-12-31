@@ -7,23 +7,24 @@
 </div>
 
 ---
-Background: Software Engineering
-Career desire: AI Engineer, Benchmark Author/Reviewer, Full-Stack, or Software Development.
 
 ## 👋 About Me
 
-Hi there,
-I'm a **Computer Science student from Oregon State University** (3.84 GPA) and grad student of the **University of Texas at Austin** for computer science. I have hands on experience shipping software across the full stack; from React frontends and Node/Express APIs to Android apps, raw-socket networking tools, CI/CD DevOps, and cloud backend systems. My Computer Science degree Software Engineering focused, my micro-credentials are in Theoretical Computer Science and Programming Fundamentals, and I'm planning to focus more on AI/ML in my graduate studies.
+I'm Chanse, a software engineer in Bend, Oregon. I build full-stack applications and benchmarks for AI coding agents. I maintain [Campus Sports HQ](https://www.campussportshq.com/), a site for tracking college recruiting, transfers and roster changes.
 
-AI-agent evaluation aligns with my interests in debugging, regression testing, and reliability. I build repeatable evaluation workflows and analyze failures against explicit criteria. My blue-collar background taught me persistence and follow-through in demanding technical work.
+At **Handshake AI**, I contributed to **about 91 benchmark tasks** in summer 2026. I built Docker environments, wrote Python reference solutions and used pytest for regression tests. I reviewed agent patches and CI logs to trace failures back to the code, the tests or the environment.
 
-I like work where correctness matters: tests, CI, debugging, reliability, and systems that have to hold up under real use.
+One Git task taught me to check *when* a test runs. A rebase could hide an invalid change, so I added a check that ran before the rebase. The revised grader rejected all 35 faulty variants and accepted three independent correct solutions.
 
-- 🔭 &nbsp;Currently working on: **beaverfrontoffice.com, contract SWE/AI work via Handshake AI.**
-- 🌱 &nbsp;Deepening: **Docker**, **mypy/static typing**, **pytest**, **PHPUnit**
-- 💼 &nbsp;Seeking: **Full-time SWE/AI-related roles**
-- 📍 &nbsp;Based in **Bend, OR**. Willing to relocate, prefer remote work.
-- ⚡ &nbsp;Background in **Physics** (A.A., COCC)
+I later developed **two ML infrastructure benchmarks**. Both passed technical review and were merged.
+
+- **Model export.** I replayed 16,634 requests on CPU to check whether an exported model preserved the original recommendations. PyTorch, ONNX Runtime and an independent NumPy implementation agreed on all 5.1 million integer outputs.
+- **Text recognition.** Should a failed OCR job retry on the same worker or start fresh? I tested both the decision and the estimated chance of success. A program could pick the right action every time and still get the probabilities wrong.
+
+My path into software engineering included blue-collar work and an A.A. in Physics at Central Oregon Community College. I earned my B.S. in Computer Science at **Oregon State University** (3.84 GPA) and I'm pursuing an M.S. in Computer Science at **UT Austin**, focused on AI and machine learning.
+
+I'm looking for **full-time roles in backend engineering, full-stack development or AI evaluation**. I prefer remote work and am open to relocating.
+
 ---
 
 ## 🛠️ Tech Stack
